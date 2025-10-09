@@ -17,6 +17,10 @@
         <meta name="title" content="Free Strong Password Generator">
         <meta name="description" content="Generate strong, secure passwords instantly. Free, private and easy to use. No tracking, no ads.">
         <title>Free Strong Password Generator</title>
+        <link rel="icon" type="image/x-icon" href="/favicon.ico">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="style.css">
     </head>
     
@@ -27,12 +31,15 @@
                 <label>
                     Length: <input type="number" id="length" value="12" min="6" max="32">
                 </label>
+                <br/>
                 <label>
                     <input type="checkbox" id="uppercase" checked> Uppercase
                 </label>
+                <br/>
                 <label>
                     <input type="checkbox" id="numbers" checked> Numbers
                 </label>
+                <br/>
                 <label>
                     <input type="checkbox" id="symbols" checked> Symbols
                 </label>
@@ -40,6 +47,8 @@
             <button id="generate">Generate Password</button>
             <input type="text" id="result" readonly>
             <button id="copy">Copy</button>
+            <br/>
+            <button onclick="navigator.share({title: 'Password Spawner', url: window.location.href})">Share 🔗</button>
         </div>
         <script src="script.js"></script>
     </body>
